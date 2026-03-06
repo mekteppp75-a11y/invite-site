@@ -1,0 +1,270 @@
+[14:30, 06.03.2026] M: <!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>8 Наурыз Шақырту</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9ecb,#ffcce0,#ffe0e0);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+overflow:hidden;
+}
+
+/* Батырма */
+#openBtn{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:30px;
+background:#ff4fa3;
+color:white;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+#openBtn:hover{transform:scale(1.1);}
+
+/* Карточка */
+.card{
+display:none;
+background:white;
+padding:40px;
+border-radius:25px;
+width:350px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+animation:fade 1s;
+}
+@keyframes fade{
+from{opacity:0;transform:scale(0.8)}
+to{opacity:1;transform:scale(1)}
+}
+h1{color:#ff4fa3;}
+p{font-size:18px;}
+
+/* Тюльпандар */
+.tulip{
+position:fixed;
+top:-50px;
+font-size:30px;
+animation:fall linear infinite;
+}
+@keyframes fall{
+0%{transform:translateY(-50px);}
+100%{transform:translateY(110vh);}
+}
+
+/* Жұлдыздар */
+.star{
+position:fixed;
+width:4px;
+height:4px;
+background:white;
+border-radius:50%;
+opacity:0.8;
+animation:twinkle linear infinite;
+}
+@keyframes twinkle{
+0%{transform:translateY(0px); opacity:0.5;}
+50%{opacity:1;}
+100%{transform:translateY(100vh); opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<!-- Батырма -->
+<button id="openBtn" onclick="openInvite()">💌 Шақыртуды ашу</button>
+
+<!-- Шақырту -->
+<div class="card" id="invite">
+<h1>🌷 Құрметті ұстаздар!</h1>
+<p>Сіздерді 8 Наурыз – Халықаралық әйелдер күніне арналған мерекелік кешке шақырамыз!</p>
+<p>📅 Күні: 7 наурыз</p>
+<p>⏰ Уақыты: 15:00</p>
+<p>📍 Өтетін орны: Акт залы</p>
+<p>✨ Көктемнің шуақты мерекесін бірге қарсы алайық!</p>
+</div>
+
+<!-- Фон музыка -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/Xk-Ieq5m34Y?autoplay=1&loop=1&playlist=Xk-Ieq5m34Y"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<script>
+// Ашылу батырмасы
+function openInvite(){
+document.getElementById("openBtn").style.display="none";
+document.getElementById("invite").style.display="block";
+}
+
+// Тюльпандар
+function createTulip(){
+let tulip=document.createElement("div");
+tulip.classList.add("tulip");
+tulip.innerHTML="🌷";
+tulip.style.left=Math.random()*100+"vw";
+tulip.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(tulip);
+setTimeout(()=>{tulip.remove();},8000);
+}
+setInterval(createTulip,700);
+
+// Жұлдыздар
+function createStar(){
+let star=document.createElement("div");
+star.classList.add("star");
+star.style.left=Math.random()*100+"vw";
+star.style.width=(2+Math.random()*3)+"px";
+star.style.height=star.style.width;
+star.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(star);
+setTimeout(()=>{star.remove();},8000);
+}
+setInterval(createStar,300);
+</script>
+
+</body>
+</html>
+[14:35, 06.03.2026] M: <!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>8 Наурыз Шақырту</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9ecb,#ffcce0,#ffe0e0);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+overflow:hidden;
+}
+
+/* Батырма */
+#openBtn{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:30px;
+background:#ff4fa3;
+color:white;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+#openBtn:hover{transform:scale(1.1);}
+
+/* Карточка */
+.card{
+display:none;
+background:white;
+padding:40px;
+border-radius:25px;
+width:350px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+animation:fade 1s;
+}
+@keyframes fade{
+from{opacity:0;transform:scale(0.8)}
+to{opacity:1;transform:scale(1)}
+}
+h1{color:#ff4fa3;}
+p{font-size:18px;}
+
+/* Тюльпандар */
+.tulip{
+position:fixed;
+top:-50px;
+font-size:30px;
+animation:fall linear infinite;
+}
+@keyframes fall{
+0%{transform:translateY(-50px);}
+100%{transform:translateY(110vh);}
+}
+
+/* Жұлдыздар */
+.star{
+position:fixed;
+width:4px;
+height:4px;
+background:white;
+border-radius:50%;
+opacity:0.8;
+animation:twinkle linear infinite;
+}
+@keyframes twinkle{
+0%{transform:translateY(0px); opacity:0.5;}
+50%{opacity:1;}
+100%{transform:translateY(100vh); opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<!-- Батырма -->
+<button id="openBtn" onclick="openInvite()">💌 Шақыртуды ашу</button>
+
+<!-- Шақырту -->
+<div class="card" id="invite">
+<h1>🌷 Құрметті ұстаздар!</h1>
+
+<p>Сіздерді 8 Наурыз – Халықаралық әйелдер күніне арналған мерекелік кешке шақырамыз!</p>
+<p>📅 Күні: 7 наурыз</p>
+<p>⏰ Уақыты: 15:00</p>
+<p>📍 Өтетін орны: Акт залы</p>
+<p>✨ Көктемнің шуақты мерекесін бірге қарсы алайық!</p>
+</div>
+
+<!-- Фон музыка -->
+<audio id="bgMusic" loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// Ашылу батырмасы
+function openInvite(){
+document.getElementById("openBtn").style.display="none";
+document.getElementById("invite").style.display="block";
+
+// Музыканы бастау
+document.getElementById("bgMusic").play();
+}
+
+// Тюльпандар
+function createTulip(){
+let tulip=document.createElement("div");
+tulip.classList.add("tulip");
+tulip.innerHTML="🌷";
+tulip.style.left=Math.random()*100+"vw";
+tulip.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(tulip);
+setTimeout(()=>{tulip.remove();},8000);
+}
+setInterval(createTulip,700);
+
+// Жұлдыздар
+function createStar(){
+let star=document.createElement("div");
+star.classList.add("star");
+star.style.left=Math.random()*100+"vw";
+star.style.width=(2+Math.random()*3)+"px";
+star.style.height=star.style.width;
+star.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(star);
+setTimeout(()=>{star.remove();},8000);
+}
+setInterval(createStar,300);
+
+</script>
+</body>
+</html>
